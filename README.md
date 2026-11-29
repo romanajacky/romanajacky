@@ -1,7 +1,7 @@
 # Romana Jacky Oloo
 ## Environmental Expert. GIS Expert. Remote Sensing Expert. Full-Stack Developer.
 
-**Hello, My name is Romana Jacky Oloo. Welcome to my portfolio.**
+**Hello, My name is Romana Jacky Oloo.**
 
 ### About me
 I am an environmental professional who uses GIS, and remote sensing, to make spatial information more useful for real-world decisions.
