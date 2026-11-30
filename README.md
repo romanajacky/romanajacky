@@ -103,6 +103,12 @@ This study uses both rainfall-based (SPI) and vegetation-health-based (VHI) drou
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
+
+**Data Analytics & Visualization**
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
 ### Professional Registration & Certifications
 #### [Responsive Web Design (freeCodeCamp)](https://www.freecodecamp.org/certification/fcc-f07a5477-a571-4940-af8e-859c788e8b16-rwdv9)
 **Date Issued**: Oct 2026
